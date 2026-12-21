@@ -83,6 +83,7 @@ export const experience: ExperienceEntry[] = [
       "adoption-handoff",
       "reusable-delivery-assets",
     ],
+    evidenceSlugs: ["mms-star"],
   },
   {
     id: "ibm",

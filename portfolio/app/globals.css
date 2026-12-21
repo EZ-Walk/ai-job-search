@@ -118,6 +118,10 @@ img {
   margin: 0 0 16px;
 }
 
+.project-article > .kicker {
+  margin: -24px 0 16px;
+}
+
 h1,
 h2,
 h3 {
